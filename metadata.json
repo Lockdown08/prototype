@@ -1,0 +1,5 @@
+{
+  "name": "The South African Pulse",
+  "description": "The premier ticket platform for the most iconic events across the Rainbow Nation. Experience the rhythm of South Africa.",
+  "requestFramePermissions": ["geolocation"]
+}
